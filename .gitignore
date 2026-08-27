@@ -1,0 +1,13 @@
+# Secrets — never commit API keys or filled-in configs
+*.key
+.env
+.env.*
+config.json
+!config.json.example
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
